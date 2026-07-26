@@ -1,0 +1,15 @@
+[
+  // Dữ liệu bệnh nhân demo lấy theo mẫu phiếu Cấp 2-3
+  {
+    "mabn": "63408",
+    "hoten": "Trịnh Ngọc Linh Đan",
+    "ngaysinh": "2023-05-27",
+    "gioitinh": "Nữ"
+  },
+  {
+    "mabn": "163907",
+    "hoten": "Dương Trọng Phú",
+    "ngaysinh": "2026-04-09",
+    "gioitinh": "Nam"
+  }
+]

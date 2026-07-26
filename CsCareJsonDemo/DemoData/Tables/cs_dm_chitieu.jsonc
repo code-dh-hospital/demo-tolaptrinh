@@ -1,0 +1,90 @@
+[
+  // ============================================================================
+  // Chỉ tiêu = 1 DÒNG của phiếu. apdung[maloai] = thứ tự trong phiếu đó.
+  // kieunhap: SO | TEXT | MEMO | DM | TINH ; chon_nhieu=true => danh mục nhiều lựa chọn
+  // Bám tài liệu "2 mẫu phiếu" (Cấp 1 = CS_C1, Cấp 2-3 = CS_C23).
+  // ============================================================================
+
+  // ---- 0. NHẬN ĐỊNH (Cấp 2-3 có dòng memo dài; Cấp 1 dùng "Nhận định khác") ----
+  { "maso": "ND_TONGQUAT", "manhom": "NHANDINH", "diengiai": "Nhận định theo dõi", "kieunhap": "MEMO", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C23": 10 }, "xoa": 0 },
+  { "maso": "ND_PHANCAP", "manhom": "NHANDINH", "diengiai": "Phân cấp chăm sóc", "kieunhap": "DM", "type_dm": "PCCS", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C23": 11 }, "xoa": 0 },
+
+  // ---- I. Chỉ số sinh tồn ----
+  { "maso": "VS_MACH", "manhom": "SINHTON", "diengiai": "Mạch", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "lần/phút", "apdung": { "CS_C1": 20, "CS_C23": 20 }, "gt_min": 20, "gt_max": 250, "xoa": 0 },
+  { "maso": "VS_NHIETDO", "manhom": "SINHTON", "diengiai": "Nhiệt độ", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "°C", "apdung": { "CS_C1": 21, "CS_C23": 21 }, "gt_min": 30, "gt_max": 43, "xoa": 0 },
+  { "maso": "VS_HUYETAP", "manhom": "SINHTON", "diengiai": "Huyết áp", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": "mmHg", "apdung": { "CS_C1": 22, "CS_C23": 22 }, "xoa": 0 },
+  { "maso": "VS_IBP", "manhom": "SINHTON", "diengiai": "IBP", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": "mmHg", "apdung": { "CS_C1": 23 }, "xoa": 0 },
+  { "maso": "VS_NHIPTHO", "manhom": "SINHTON", "diengiai": "Nhịp thở", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "lần/phút", "apdung": { "CS_C1": 24, "CS_C23": 24 }, "gt_min": 5, "gt_max": 99, "xoa": 0 },
+  { "maso": "VS_SPO2", "manhom": "SINHTON", "diengiai": "SpO₂", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "%", "apdung": { "CS_C1": 25, "CS_C23": 25 }, "gt_min": 30, "gt_max": 100, "xoa": 0 },
+  { "maso": "VS_CANNANG", "manhom": "SINHTON", "diengiai": "Cân nặng", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "kg", "apdung": { "CS_C23": 26 }, "gt_min": 0.5, "gt_max": 200, "xoa": 0 },
+  { "maso": "VS_BMI", "manhom": "SINHTON", "diengiai": "BMI", "kieunhap": "TINH", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C23": 27 }, "xoa": 0 },
+
+  // ---- Toàn thân ----
+  { "maso": "TT_TRIGIAC", "manhom": "TOANTHAN", "diengiai": "Tri giác (AVPU)", "kieunhap": "DM", "type_dm": "AVPU", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 30, "CS_C23": 31 }, "xoa": 0 },
+  { "maso": "TT_DANIEM", "manhom": "TOANTHAN", "diengiai": "Da, niêm mạc", "kieunhap": "DM", "type_dm": "DANIEM", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 31, "CS_C23": 30 }, "xoa": 0 },
+
+  // ---- Hô hấp: thở máy (chỉ Cấp 1) ----
+  { "maso": "HH_MAY_MODE", "manhom": "HOHAP_MAY", "diengiai": "Mode / PEEP", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 40 }, "xoa": 0 },
+  { "maso": "HH_MAY_FIO2", "manhom": "HOHAP_MAY", "diengiai": "FiO₂", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "%", "apdung": { "CS_C1": 41 }, "gt_min": 21, "gt_max": 100, "xoa": 0 },
+  { "maso": "HH_MAY_LOAI", "manhom": "HOHAP_MAY", "diengiai": "NKQ / MKQ / CPAP", "kieunhap": "DM", "type_dm": "THOMAY", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 42 }, "xoa": 0 },
+
+  // ---- Hô hấp: thở oxy + kiểu thở ----
+  { "maso": "HH_KIEUTHO", "manhom": "HOHAP", "diengiai": "Kiểu thở", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 45, "CS_C23": 40 }, "xoa": 0 },
+  { "maso": "HH_OXY", "manhom": "HOHAP_OXY", "diengiai": "Thở oxy (Canula/Mask/HFNC/Bóp bóng)", "kieunhap": "DM", "type_dm": "OXY", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 46, "CS_C23": 41 }, "xoa": 0 },
+  { "maso": "HH_LITPHUT", "manhom": "HOHAP_OXY", "diengiai": "Lít/phút", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "l/p", "apdung": { "CS_C1": 47, "CS_C23": 42 }, "gt_min": 0, "gt_max": 60, "xoa": 0 },
+
+  // ---- Tuần hoàn ----
+  { "maso": "TH_CVP", "manhom": "TUANHOAN", "diengiai": "CVP", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "cmH₂O", "apdung": { "CS_C1": 50 }, "gt_min": -10, "gt_max": 40, "xoa": 0 },
+  { "maso": "TH_MACHTC", "manhom": "TUANHOAN", "diengiai": "Tính chất mạch", "kieunhap": "DM", "type_dm": "MACHTC", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 51, "CS_C23": 51 }, "xoa": 0 },
+  { "maso": "TH_DOMAOMACH", "manhom": "TUANHOAN", "diengiai": "Thời gian đổ đầy mao mạch", "kieunhap": "DM", "type_dm": "DOMAOMACH", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 52, "CS_C23": 50 }, "xoa": 0 },
+  { "maso": "TH_CATHETER", "manhom": "TUANHOAN", "diengiai": "Catheter TMTT – ngoại biên", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 53 }, "xoa": 0 },
+  { "maso": "TH_NHANDINHKHAC", "manhom": "TUANHOAN", "diengiai": "Nhận định khác", "kieunhap": "MEMO", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 54 }, "xoa": 0 },
+
+  // ---- Dinh dưỡng ----
+  { "maso": "DD_CHEDOAN", "manhom": "DINHDUONG", "diengiai": "Chế độ ăn", "kieunhap": "DM", "type_dm": "CHEDOAN", "chon_nhieu": true, "donvi": null, "apdung": { "CS_C1": 60, "CS_C23": 60 }, "xoa": 0 },
+  { "maso": "DD_LUONGAN", "manhom": "DINHDUONG", "diengiai": "Lượng ăn/lần", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": "ml", "apdung": { "CS_C1": 61, "CS_C23": 61 }, "xoa": 0 },
+
+  // ---- Dẫn lưu / HMNT (chỉ Cấp 1) ----
+  { "maso": "DL_LOAI", "manhom": "DANLUU", "diengiai": "Loại dẫn lưu / HMNT", "kieunhap": "DM", "type_dm": "LOAIDANLUU", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 70 }, "xoa": 0 },
+  { "maso": "DL_TINHTRANG", "manhom": "DANLUU", "diengiai": "Tình trạng", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 71 }, "xoa": 0 },
+  { "maso": "DL_SOLUONG", "manhom": "DANLUU", "diengiai": "Số lượng – Màu sắc", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": "ml", "apdung": { "CS_C1": 72 }, "xoa": 0 },
+
+  // ---- Dịch vào (chỉ Cấp 1) ----
+  { "maso": "DV_TRUYEN", "manhom": "DICHVAO", "diengiai": "Dịch truyền", "kieunhap": "MEMO", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 80 }, "xoa": 0 },
+  { "maso": "DV_KHAC", "manhom": "DICHVAO", "diengiai": "Dịch khác (ăn, uống…)", "kieunhap": "MEMO", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 81 }, "xoa": 0 },
+  { "maso": "DV_TONG", "manhom": "DICHVAO", "diengiai": "Tổng cộng", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "ml", "apdung": { "CS_C1": 82 }, "gt_min": 0, "gt_max": 20000, "xoa": 0 },
+
+  // ---- Dịch ra (chỉ Cấp 1) ----
+  { "maso": "DR_NUOCTIEU", "manhom": "DICHRA", "diengiai": "Nước tiểu", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 90 }, "xoa": 0 },
+  { "maso": "DR_KHAC", "manhom": "DICHRA", "diengiai": "Dịch khác (dẫn lưu, chất nôn…)", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 91 }, "xoa": 0 },
+  { "maso": "DR_TONG", "manhom": "DICHRA", "diengiai": "Tổng cộng", "kieunhap": "SO", "type_dm": null, "chon_nhieu": false, "donvi": "ml", "apdung": { "CS_C1": 92 }, "gt_min": 0, "gt_max": 20000, "xoa": 0 },
+
+  // ---- Chăm sóc cơ bản (Cấp 2-3 nhiều hơn) ----
+  { "maso": "CB_GIACNGU", "manhom": "COBAN", "diengiai": "Giấc ngủ, nghỉ ngơi", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C23": 100 }, "xoa": 0 },
+  { "maso": "CB_VESINH", "manhom": "COBAN", "diengiai": "Vệ sinh cá nhân", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 100, "CS_C23": 101 }, "xoa": 0 },
+  { "maso": "CB_TINHTHAN", "manhom": "COBAN", "diengiai": "Tinh thần", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C23": 102 }, "xoa": 0 },
+  { "maso": "CB_VANDONG", "manhom": "COBAN", "diengiai": "Vận động – PHCN", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 101, "CS_C23": 103 }, "xoa": 0 },
+
+  // ---- Theo dõi khác: thang điểm + cảnh báo ----
+  { "maso": "TD_CANHBAO", "manhom": "TDKHAC", "diengiai": "Cảnh báo sớm", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C23": 110 }, "xoa": 0 },
+  { "maso": "TD_VIP", "manhom": "TDKHAC", "diengiai": "VIP score (viêm tĩnh mạch)", "kieunhap": "DM", "type_dm": "VIP", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 110, "CS_C23": 111 }, "xoa": 0 },
+  { "maso": "TD_NIPS", "manhom": "TD_DAU", "diengiai": "Đau NIPS (< 2 tháng)", "kieunhap": "DM", "type_dm": "NIPS", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 111, "CS_C23": 112 }, "xoa": 0 },
+  { "maso": "TD_FLACC", "manhom": "TD_DAU", "diengiai": "Đau FLACC (2 tháng–3 tuổi)", "kieunhap": "DM", "type_dm": "FLACC", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 112, "CS_C23": 113 }, "xoa": 0 },
+  { "maso": "TD_FACES", "manhom": "TD_DAU", "diengiai": "Đau FACES (> 3 tuổi)", "kieunhap": "DM", "type_dm": "FACES", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 113, "CS_C23": 114 }, "xoa": 0 },
+  { "maso": "TD_BRADEN", "manhom": "TDKHAC", "diengiai": "BRADEN (nguy cơ loét)", "kieunhap": "DM", "type_dm": "BRADEN", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 114, "CS_C23": 115 }, "xoa": 0 },
+  { "maso": "TD_MORSE", "manhom": "TDKHAC", "diengiai": "MORSE (nguy cơ té ngã)", "kieunhap": "DM", "type_dm": "MORSE", "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 115, "CS_C23": 116 }, "xoa": 0 },
+  { "maso": "TD_PHU", "manhom": "TDKHAC", "diengiai": "Phù (toàn thân/chi trên/chi dưới)", "kieunhap": "DM", "type_dm": "PHU", "chon_nhieu": true, "donvi": null, "apdung": { "CS_C1": 116 }, "xoa": 0 },
+  { "maso": "TD_XUATHUYET", "manhom": "TDKHAC", "diengiai": "Xuất huyết dưới da / Hematoma", "kieunhap": "MEMO", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 117 }, "xoa": 0 },
+  { "maso": "TD_VT_VITRI", "manhom": "TD_VT", "diengiai": "Vết thương/vết mổ – Vị trí", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 118 }, "xoa": 0 },
+  { "maso": "TD_VT_TINHTRANG", "manhom": "TD_VT", "diengiai": "Vết thương/vết mổ – Tình trạng", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 119 }, "xoa": 0 },
+  { "maso": "TD_LOET_VITRI", "manhom": "TD_LOET", "diengiai": "Theo dõi loét – Vị trí", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 120 }, "xoa": 0 },
+  { "maso": "TD_LOET_TINHTRANG", "manhom": "TD_LOET", "diengiai": "Theo dõi loét – Tình trạng", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 121 }, "xoa": 0 },
+  { "maso": "TD_NKQ", "manhom": "TDKHAC", "diengiai": "NKQ – Tình trạng", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 122 }, "xoa": 0 },
+  { "maso": "TD_SONDEDD", "manhom": "TDKHAC", "diengiai": "Sonde DD – Tình trạng", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 123 }, "xoa": 0 },
+  { "maso": "TD_SONDETIEU", "manhom": "TDKHAC", "diengiai": "Sonde tiểu – Tình trạng", "kieunhap": "TEXT", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 124 }, "xoa": 0 },
+  { "maso": "TD_KHAC", "manhom": "TDKHAC", "diengiai": "Theo dõi khác", "kieunhap": "MEMO", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 125, "CS_C23": 117 }, "xoa": 0 },
+
+  // ---- Can thiệp điều dưỡng (memo) + Bàn giao (Cấp 2-3) ----
+  { "maso": "CT_DIEUDUONG", "manhom": "CANTHIEP", "diengiai": "Can thiệp điều dưỡng", "kieunhap": "MEMO", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C1": 130, "CS_C23": 130 }, "xoa": 0 },
+  { "maso": "CT_BANGIAO", "manhom": "CANTHIEP", "diengiai": "Bàn giao", "kieunhap": "MEMO", "type_dm": null, "chon_nhieu": false, "donvi": null, "apdung": { "CS_C23": 131 }, "xoa": 0 }
+]

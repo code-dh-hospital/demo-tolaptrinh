@@ -1,0 +1,43 @@
+{
+  // File kiểm chứng tự tách tờ: 10 cột cùng ngày, socot_in=4 => [4,4,2] = 3 tờ runtime
+  "idchamsoc": 1003,
+  "maloai": "CS_C23",
+  "mabn": "63408",
+  "makb": "KB_DEMO_001",
+  "maba": "010307/26",
+  "iddienbien": 88123,
+  "ngaychamsoc": "2026-03-31",
+  "hanhchinh": {
+    "tenbn": "Trịnh Ngọc Linh Đan",
+    "ngaysinh": "2023-05-27",
+    "gioitinh": "Nữ",
+    "tenkhoa": "KHOA NỘI TỔNG HỢP",
+    "phong": "Buồng 413",
+    "giuong": "H029",
+    "ms": "38/BV2",
+    "chandoan": "[J06.9] Nhiễm trùng đường hô hấp trên cấp, không phân loại"
+  },
+  "thongtinchung": {
+    "co_diung": false,
+    "tiensudiung": "Chưa ghi nhận",
+    "ghichu_dd": "File demo tách tờ",
+    "bangiao": null
+  },
+  "chandoandd": [
+    { "stt": 1, "ma": "HH", "chandoan": "Ho không hiệu quả liên quan đến yếu cơ hô hấp", "muctieu": "NB ho tống đàm hiệu quả sau can thiệp" }
+  ],
+  "xoa": 0,
+  "trangthai": 0,
+  "cot": [
+    { "thutu": 1, "ngay": "2026-03-31", "gio": "07:00", "manv": "DD0123", "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như", "ma_phancap": "3", "giatri": { "VS_MACH": 134, "VS_NHIETDO": 37.5, "VS_SPO2": 98, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 2, "ngay": "2026-03-31", "gio": "08:00", "manv": "DD0123", "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như", "ma_phancap": "3", "giatri": { "VS_MACH": 132, "VS_NHIETDO": 37.4, "VS_SPO2": 98, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 3, "ngay": "2026-03-31", "gio": "09:00", "manv": "DD0123", "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như", "ma_phancap": "3", "giatri": { "VS_MACH": 130, "VS_NHIETDO": 37.3, "VS_SPO2": 98, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 4, "ngay": "2026-03-31", "gio": "10:00", "manv": "DD0123", "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như", "ma_phancap": "3", "giatri": { "VS_MACH": 130, "VS_NHIETDO": 37.2, "VS_SPO2": 98, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 5, "ngay": "2026-03-31", "gio": "11:00", "manv": "DD0123", "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như", "ma_phancap": "3", "giatri": { "VS_MACH": 129, "VS_NHIETDO": 37.1, "VS_SPO2": 99, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 6, "ngay": "2026-03-31", "gio": "12:00", "manv": "DD0123", "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như", "ma_phancap": "3", "giatri": { "VS_MACH": 128, "VS_NHIETDO": 37.0, "VS_SPO2": 99, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 7, "ngay": "2026-03-31", "gio": "13:00", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "3", "giatri": { "VS_MACH": 128, "VS_NHIETDO": 37.0, "VS_SPO2": 99, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 8, "ngay": "2026-03-31", "gio": "14:00", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "3", "giatri": { "VS_MACH": 127, "VS_NHIETDO": 36.9, "VS_SPO2": 99, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 9, "ngay": "2026-03-31", "gio": "15:00", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "3", "giatri": { "VS_MACH": 126, "VS_NHIETDO": 36.8, "VS_SPO2": 99, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } },
+    { "thutu": 10, "ngay": "2026-03-31", "gio": "16:00", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "3", "giatri": { "VS_MACH": 125, "VS_NHIETDO": 36.8, "VS_SPO2": 99, "TT_TRIGIAC": "TINHTAO", "TD_BRADEN": "KHONG" }, "mahoa": { "C": ["C2"] } }
+  ]
+}

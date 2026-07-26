@@ -1,0 +1,5 @@
+PDF: C:\Users\ongtr\Desktop\DH-EMR\PhieuChamSoc\Simplev3\CsCareJsonDemo\DemoData\Output\report_CS_C1_1002_20260726_161759.pdf
+Loai: CS_C1
+So cot du lieu: 10
+So trang in (runtime): 6
+Thoi gian: 2026-07-26 16:17:59

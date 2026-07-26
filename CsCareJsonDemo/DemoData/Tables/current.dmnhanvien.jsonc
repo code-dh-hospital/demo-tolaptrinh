@@ -1,0 +1,6 @@
+[
+  /* Danh mục nhân viên điều dưỡng dùng cho chữ ký cột */
+  { "manv": "DD0123", "holot": "Nguyễn Dương Hồng", "ten": "Như", "taikhoan": "nhunhu", "hocham": "CN ĐD" },
+  { "manv": "DD0124", "holot": "Nguyễn Huỳnh", "ten": "Hương", "taikhoan": "huongnh", "hocham": "ĐD" },
+  { "manv": "DD0125", "holot": "Phan Thị Bích", "ten": "Ngọc", "taikhoan": "bichngoc", "hocham": "ĐD CĐ" }
+]

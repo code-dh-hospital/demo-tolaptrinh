@@ -1,0 +1,60 @@
+{
+  // Phiếu Cấp 1 (MS 37/BV2) - BN 163907, 9 cột giờ trong 1 ngày chăm sóc
+  "idchamsoc": 1002,
+  "maloai": "CS_C1",
+  "mabn": "163907",
+  "makb": "KB_DEMO_002",
+  "maba": "022580/26",
+  "iddienbien": 88124,
+  "ngaychamsoc": "2026-07-15",
+  "hanhchinh": {
+    "tenbn": "Dương Trọng Phú",
+    "ngaysinh": "2026-04-09",
+    "gioitinh": "Nam",
+    "tenkhoa": "KHOA HSTC VÀ CHỐNG ĐỘC",
+    "phong": "Buồng 1",
+    "giuong": "H014",
+    "ms": "37/BV2",
+    "chandoan": "[M30.3] Hội chứng hạch bạch huyết niêm mạc [Kawasaki]"
+  },
+  "thongtinchung": {
+    "co_diung": false,
+    "tiensudiung": "Chưa ghi nhận",
+    "ghichu_dd": "Theo dõi sát dấu hiệu sinh tồn, chống sốc",
+    "bangiao": null
+  },
+  "chandoandd": [
+    { "stt": 1, "ma": "HH", "chandoan": "Nguy cơ suy hô hấp liên quan đến bệnh lý nền", "muctieu": "NB duy trì SpO2 > 95% trong ca trực" }
+  ],
+  "xoa": 0,
+  "trangthai": 0,
+  "cot": [
+    { "thutu": 1, "ngay": "2026-07-15", "gio": "09:00", "manv": "DD0125", "tennv_snapshot": "ĐD CĐ Phan Thị Bích Ngọc", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 140, "VS_NHIETDO": 38.2, "VS_HUYETAP": "90/50", "VS_NHIPTHO": 40, "VS_SPO2": 96, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "MASK", "HH_LITPHUT": 5, "TH_MACHTC": "DEU", "DD_CHEDOAN": ["SUA"], "TD_BRADEN": "THAP", "TD_MORSE": "TRUNGBINH", "CT_DIEUDUONG": "Chườm ấm hạ sốt, theo dõi tri giác" },
+      "mahoa": { "T": ["2", "3"], "C": ["C2", "C3", "C7"], "CLS": ["1"], "TV": ["4"] } },
+    { "thutu": 2, "ngay": "2026-07-15", "gio": "13:00", "manv": "DD0125", "tennv_snapshot": "ĐD CĐ Phan Thị Bích Ngọc", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 138, "VS_NHIETDO": 37.8, "VS_HUYETAP": "92/52", "VS_NHIPTHO": 38, "VS_SPO2": 97, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "MASK", "HH_LITPHUT": 5, "TH_MACHTC": "DEU", "TD_BRADEN": "THAP", "TD_MORSE": "TRUNGBINH" },
+      "mahoa": { "T": ["2"], "C": ["C2"] } },
+    { "thutu": 3, "ngay": "2026-07-15", "gio": "15:00", "manv": "DD0125", "tennv_snapshot": "ĐD CĐ Phan Thị Bích Ngọc", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 136, "VS_NHIETDO": 37.5, "VS_HUYETAP": "94/54", "VS_NHIPTHO": 36, "VS_SPO2": 97, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "CANULA", "HH_LITPHUT": 3, "TH_MACHTC": "DEU" },
+      "mahoa": { "C": ["C2"] } },
+    { "thutu": 4, "ngay": "2026-07-15", "gio": "18:00", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 134, "VS_NHIETDO": 37.2, "VS_HUYETAP": "95/55", "VS_NHIPTHO": 34, "VS_SPO2": 98, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "CANULA", "HH_LITPHUT": 3, "TH_MACHTC": "DEU" },
+      "mahoa": { "T": ["1"], "C": ["C2"] } },
+    { "thutu": 5, "ngay": "2026-07-15", "gio": "20:00", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 132, "VS_NHIETDO": 37.0, "VS_HUYETAP": "96/56", "VS_NHIPTHO": 32, "VS_SPO2": 98, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "CANULA", "HH_LITPHUT": 2, "TH_MACHTC": "DEU" },
+      "mahoa": { "C": ["C2"] } },
+    { "thutu": 6, "ngay": "2026-07-15", "gio": "21:00", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 130, "VS_NHIETDO": 37.0, "VS_HUYETAP": "96/58", "VS_NHIPTHO": 30, "VS_SPO2": 99, "TT_TRIGIAC": "TINHTAO", "HH_OXY": "CANULA", "HH_LITPHUT": 2 },
+      "mahoa": { "C": ["C2"] } },
+    { "thutu": 7, "ngay": "2026-07-15", "gio": "21:15", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 130, "VS_NHIETDO": 37.0, "VS_SPO2": 99, "HH_OXY": "CANULA", "HH_LITPHUT": 2 },
+      "mahoa": { "C": ["C2"] } },
+    { "thutu": 8, "ngay": "2026-07-15", "gio": "21:45", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 128, "VS_NHIETDO": 36.9, "VS_SPO2": 99 },
+      "mahoa": { "C": ["C2"] } },
+    { "thutu": 9, "ngay": "2026-07-15", "gio": "23:00", "manv": "DD0124", "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương", "ma_phancap": "1",
+      "giatri": { "VS_MACH": 126, "VS_NHIETDO": 36.8, "VS_HUYETAP": "98/60", "VS_NHIPTHO": 28, "VS_SPO2": 99, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "CANULA", "HH_LITPHUT": 2, "TH_MACHTC": "DEU" },
+      "mahoa": { "C": ["C2", "C3"] } }
+  ]
+}

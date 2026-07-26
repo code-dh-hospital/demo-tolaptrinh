@@ -1,0 +1,45 @@
+[
+  // ============================================================================
+  // Danh mục can thiệp mã hóa: nhom = T / XN / CLS / C / TV
+  // (dùng cho khối "Nội dung mã hóa" tự sinh ở chân trang in)
+  // ============================================================================
+
+  // ---- Nhóm T: Thực hiện thuốc theo chỉ định ----
+  { "nhom": "T", "maso": "1", "diengiai": "Thực hiện y lệnh thuốc uống", "thutu": 1, "xoa": 0 },
+  { "nhom": "T", "maso": "2", "diengiai": "Thực hiện y lệnh thuốc tiêm", "thutu": 2, "xoa": 0 },
+  { "nhom": "T", "maso": "3", "diengiai": "Truyền dịch", "thutu": 3, "xoa": 0 },
+  { "nhom": "T", "maso": "5", "diengiai": "Đặt hậu môn", "thutu": 5, "xoa": 0 },
+  { "nhom": "T", "maso": "6", "diengiai": "Thực hiện thuốc truyền", "thutu": 6, "xoa": 0 },
+
+  // ---- Nhóm XN: Thực hiện chỉ định xét nghiệm ----
+  { "nhom": "XN", "maso": "1", "diengiai": "Lấy mẫu xét nghiệm theo chỉ định", "thutu": 1, "xoa": 0 },
+
+  // ---- Nhóm CLS: Thực hiện chỉ định cận lâm sàng ----
+  { "nhom": "CLS", "maso": "1", "diengiai": "Xét nghiệm huyết học", "thutu": 1, "xoa": 0 },
+  { "nhom": "CLS", "maso": "2", "diengiai": "Sinh hóa máu", "thutu": 2, "xoa": 0 },
+  { "nhom": "CLS", "maso": "3", "diengiai": "Đường huyết mao mạch", "thutu": 3, "xoa": 0 },
+  { "nhom": "CLS", "maso": "4", "diengiai": "Nước tiểu", "thutu": 4, "xoa": 0 },
+  { "nhom": "CLS", "maso": "6", "diengiai": "Siêu âm", "thutu": 6, "xoa": 0 },
+  { "nhom": "CLS", "maso": "7", "diengiai": "Xquang", "thutu": 7, "xoa": 0 },
+  { "nhom": "CLS", "maso": "12", "diengiai": "Xét nghiệm khác", "thutu": 12, "xoa": 0 },
+
+  // ---- Nhóm C: Chăm sóc điều dưỡng ----
+  { "nhom": "C", "maso": "C2", "diengiai": "Đo dấu hiệu sinh tồn", "thutu": 2, "xoa": 0 },
+  { "nhom": "C", "maso": "C3", "diengiai": "Báo BS khám", "thutu": 3, "xoa": 0 },
+  { "nhom": "C", "maso": "C7", "diengiai": "Cho NB nằm tư thế thích hợp", "thutu": 7, "xoa": 0 },
+  { "nhom": "C", "maso": "C13", "diengiai": "Theo dõi hô hấp", "thutu": 13, "xoa": 0 },
+  { "nhom": "C", "maso": "C121", "diengiai": "Theo dõi tình trạng NB", "thutu": 121, "xoa": 0 },
+
+  // ---- Nhóm TV: Tư vấn, giáo dục sức khỏe (1 -> 11) ----
+  { "nhom": "TV", "maso": "1", "diengiai": "Nội quy BV, khoa điều trị, chế độ BHYT", "thutu": 1, "xoa": 0 },
+  { "nhom": "TV", "maso": "2", "diengiai": "Phổ biến các dịch vụ hiện có tại BV", "thutu": 2, "xoa": 0 },
+  { "nhom": "TV", "maso": "3", "diengiai": "Các vấn đề ATNB: đề phòng té ngã, loét do tì đè, nhiễm khuẩn BV", "thutu": 3, "xoa": 0 },
+  { "nhom": "TV", "maso": "4", "diengiai": "NB/người nhà phối hợp NVYT theo dõi tình trạng bệnh và báo triệu chứng bất thường", "thutu": 4, "xoa": 0 },
+  { "nhom": "TV", "maso": "5", "diengiai": "Giải thích, trấn an tinh thần NB, người nhà", "thutu": 5, "xoa": 0 },
+  { "nhom": "TV", "maso": "6", "diengiai": "Vệ sinh cá nhân, giường bệnh sạch sẽ", "thutu": 6, "xoa": 0 },
+  { "nhom": "TV", "maso": "7", "diengiai": "Vận động, nghỉ ngơi", "thutu": 7, "xoa": 0 },
+  { "nhom": "TV", "maso": "8", "diengiai": "Sử dụng thuốc an toàn và hiệu quả", "thutu": 8, "xoa": 0 },
+  { "nhom": "TV", "maso": "9", "diengiai": "Tác dụng phụ của thuốc", "thutu": 9, "xoa": 0 },
+  { "nhom": "TV", "maso": "10", "diengiai": "Chế độ dinh dưỡng theo y lệnh", "thutu": 10, "xoa": 0 },
+  { "nhom": "TV", "maso": "11", "diengiai": "GDSK về bệnh và cách chăm sóc", "thutu": 11, "xoa": 0 }
+]

@@ -1,0 +1,20 @@
+[
+  // Nhóm chỉ tiêu (cho phép 2 cấp qua maso_cha). thutu quyết định thứ tự dải nhóm.
+  { "maso": "NHANDINH", "diengiai": "Nhận định theo dõi", "maso_cha": null, "thutu": 10, "xoa": 0 },
+  { "maso": "SINHTON", "diengiai": "Chỉ số sinh tồn, sinh trắc", "maso_cha": null, "thutu": 20, "xoa": 0 },
+  { "maso": "TOANTHAN", "diengiai": "Toàn thân", "maso_cha": null, "thutu": 30, "xoa": 0 },
+  { "maso": "HOHAP", "diengiai": "Hô hấp", "maso_cha": null, "thutu": 40, "xoa": 0 },
+  { "maso": "HOHAP_MAY", "diengiai": "Thở máy", "maso_cha": "HOHAP", "thutu": 41, "xoa": 0 },
+  { "maso": "HOHAP_OXY", "diengiai": "Thở oxy", "maso_cha": "HOHAP", "thutu": 42, "xoa": 0 },
+  { "maso": "TUANHOAN", "diengiai": "Tuần hoàn", "maso_cha": null, "thutu": 50, "xoa": 0 },
+  { "maso": "DINHDUONG", "diengiai": "Dinh dưỡng", "maso_cha": null, "thutu": 60, "xoa": 0 },
+  { "maso": "DANLUU", "diengiai": "Dẫn lưu / Hậu môn nhân tạo", "maso_cha": null, "thutu": 70, "xoa": 0 },
+  { "maso": "DICHVAO", "diengiai": "Dịch vào", "maso_cha": null, "thutu": 80, "xoa": 0 },
+  { "maso": "DICHRA", "diengiai": "Dịch ra", "maso_cha": null, "thutu": 90, "xoa": 0 },
+  { "maso": "COBAN", "diengiai": "Chăm sóc cơ bản", "maso_cha": null, "thutu": 100, "xoa": 0 },
+  { "maso": "TDKHAC", "diengiai": "Theo dõi khác", "maso_cha": null, "thutu": 110, "xoa": 0 },
+  { "maso": "TD_DAU", "diengiai": "Đánh giá thang điểm đau", "maso_cha": "TDKHAC", "thutu": 111, "xoa": 0 },
+  { "maso": "TD_VT", "diengiai": "Vết thương / vết mổ", "maso_cha": "TDKHAC", "thutu": 112, "xoa": 0 },
+  { "maso": "TD_LOET", "diengiai": "Theo dõi loét", "maso_cha": "TDKHAC", "thutu": 113, "xoa": 0 },
+  { "maso": "CANTHIEP", "diengiai": "Can thiệp điều dưỡng", "maso_cha": null, "thutu": 120, "xoa": 0 }
+]

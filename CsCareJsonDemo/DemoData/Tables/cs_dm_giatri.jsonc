@@ -1,0 +1,103 @@
+[
+  // ============================================================================
+  // Danh mục giá trị dùng chung, phân biệt bằng "type".
+  // LOAIPHIEU quyết định layout + số cột in runtime (thuoctinh.socot_in).
+  // Thang điểm (VIP/BRADEN/MORSE/NIPS/FLACC/FACES) cũng nằm ở đây, khoảng điểm
+  // để trong thuoctinh (diem_tu/diem_den) cho báo cáo về sau.
+  // ============================================================================
+
+  // ---- Loại phiếu ----
+  { "type": "LOAIPHIEU", "maso": "CS_C1", "diengiai": "Phiếu theo dõi và chăm sóc Cấp 1", "thuoctinh": { "ms": "37/BV2", "layout": "C1", "socot_in": 9 }, "xoa": 0 },
+  { "type": "LOAIPHIEU", "maso": "CS_C23", "diengiai": "Phiếu theo dõi và chăm sóc Cấp 2-3", "thuoctinh": { "ms": "38/BV2", "layout": "C23", "socot_in": 4 }, "xoa": 0 },
+
+  // ---- Phân cấp chăm sóc ----
+  { "type": "PCCS", "maso": "1", "diengiai": "Cấp I", "thuoctinh": {}, "xoa": 0 },
+  { "type": "PCCS", "maso": "2", "diengiai": "Cấp II", "thuoctinh": {}, "xoa": 0 },
+  { "type": "PCCS", "maso": "3", "diengiai": "Cấp III", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Tri giác (AVPU) ----
+  { "type": "AVPU", "maso": "TINHTAO", "diengiai": "Tỉnh táo", "thuoctinh": {}, "xoa": 0 },
+  { "type": "AVPU", "maso": "LOINOI", "diengiai": "Đáp ứng lời nói", "thuoctinh": {}, "xoa": 0 },
+  { "type": "AVPU", "maso": "DAU", "diengiai": "Đáp ứng đau", "thuoctinh": {}, "xoa": 0 },
+  { "type": "AVPU", "maso": "KHONGDU", "diengiai": "Không đáp ứng", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Da, niêm mạc ----
+  { "type": "DANIEM", "maso": "HONG", "diengiai": "Hồng", "thuoctinh": {}, "xoa": 0 },
+  { "type": "DANIEM", "maso": "NHOT", "diengiai": "Nhợt", "thuoctinh": {}, "xoa": 0 },
+  { "type": "DANIEM", "maso": "TIM", "diengiai": "Tím", "thuoctinh": {}, "xoa": 0 },
+  { "type": "DANIEM", "maso": "VANGDA", "diengiai": "Vàng da", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Thở máy (NKQ/MKQ/CPAP) ----
+  { "type": "THOMAY", "maso": "NKQ", "diengiai": "NKQ", "thuoctinh": {}, "xoa": 0 },
+  { "type": "THOMAY", "maso": "MKQ", "diengiai": "MKQ", "thuoctinh": {}, "xoa": 0 },
+  { "type": "THOMAY", "maso": "CPAP", "diengiai": "CPAP", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Thở oxy ----
+  { "type": "OXY", "maso": "CANULA", "diengiai": "Canula", "thuoctinh": {}, "xoa": 0 },
+  { "type": "OXY", "maso": "MASK", "diengiai": "Mask", "thuoctinh": {}, "xoa": 0 },
+  { "type": "OXY", "maso": "HFNC", "diengiai": "HFNC", "thuoctinh": {}, "xoa": 0 },
+  { "type": "OXY", "maso": "BOPBONG", "diengiai": "Bóp bóng", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Tính chất mạch ----
+  { "type": "MACHTC", "maso": "DEU", "diengiai": "Đều", "thuoctinh": {}, "xoa": 0 },
+  { "type": "MACHTC", "maso": "KHONGDEU", "diengiai": "Không đều", "thuoctinh": {}, "xoa": 0 },
+  { "type": "MACHTC", "maso": "YEU", "diengiai": "Yếu", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Thời gian đổ đầy mao mạch ----
+  { "type": "DOMAOMACH", "maso": "DUOI2S", "diengiai": "< 2 giây", "thuoctinh": {}, "xoa": 0 },
+  { "type": "DOMAOMACH", "maso": "TREN2S", "diengiai": "≥ 2 giây", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Chế độ ăn (nhiều lựa chọn) ----
+  { "type": "CHEDOAN", "maso": "SUP", "diengiai": "Súp", "thuoctinh": {}, "xoa": 0 },
+  { "type": "CHEDOAN", "maso": "BOT", "diengiai": "Bột", "thuoctinh": {}, "xoa": 0 },
+  { "type": "CHEDOAN", "maso": "CHAO", "diengiai": "Cháo", "thuoctinh": {}, "xoa": 0 },
+  { "type": "CHEDOAN", "maso": "SUA", "diengiai": "Sữa", "thuoctinh": {}, "xoa": 0 },
+  { "type": "CHEDOAN", "maso": "NUOC", "diengiai": "Nước", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Loại dẫn lưu / HMNT ----
+  { "type": "LOAIDANLUU", "maso": "DANLUU", "diengiai": "Dẫn lưu", "thuoctinh": {}, "xoa": 0 },
+  { "type": "LOAIDANLUU", "maso": "HMNT", "diengiai": "Hậu môn nhân tạo", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Phù (nhiều lựa chọn) ----
+  { "type": "PHU", "maso": "TOANTHAN", "diengiai": "Toàn thân", "thuoctinh": {}, "xoa": 0 },
+  { "type": "PHU", "maso": "CHITREN", "diengiai": "Chi trên", "thuoctinh": {}, "xoa": 0 },
+  { "type": "PHU", "maso": "CHIDUOI", "diengiai": "Chi dưới", "thuoctinh": {}, "xoa": 0 },
+
+  // ---- Thang điểm VIP (viêm tĩnh mạch): Độ 00 -> Độ 05 ----
+  { "type": "VIP", "maso": "0", "diengiai": "Độ 00", "thuoctinh": { "diem_tu": 0, "diem_den": 0 }, "xoa": 0 },
+  { "type": "VIP", "maso": "1", "diengiai": "Độ 01", "thuoctinh": { "diem_tu": 1, "diem_den": 1 }, "xoa": 0 },
+  { "type": "VIP", "maso": "2", "diengiai": "Độ 02", "thuoctinh": { "diem_tu": 2, "diem_den": 2 }, "xoa": 0 },
+  { "type": "VIP", "maso": "3", "diengiai": "Độ 03", "thuoctinh": { "diem_tu": 3, "diem_den": 3 }, "xoa": 0 },
+  { "type": "VIP", "maso": "4", "diengiai": "Độ 04", "thuoctinh": { "diem_tu": 4, "diem_den": 4 }, "xoa": 0 },
+  { "type": "VIP", "maso": "5", "diengiai": "Độ 05", "thuoctinh": { "diem_tu": 5, "diem_den": 5 }, "xoa": 0 },
+
+  // ---- Thang điểm BRADEN (nguy cơ loét) ----
+  { "type": "BRADEN", "maso": "KHONG", "diengiai": "Không nguy cơ", "thuoctinh": { "diem_tu": 19, "diem_den": 23 }, "xoa": 0 },
+  { "type": "BRADEN", "maso": "THAP", "diengiai": "Nguy cơ thấp", "thuoctinh": { "diem_tu": 15, "diem_den": 18 }, "xoa": 0 },
+  { "type": "BRADEN", "maso": "TRUNGBINH", "diengiai": "Nguy cơ trung bình", "thuoctinh": { "diem_tu": 13, "diem_den": 14 }, "xoa": 0 },
+  { "type": "BRADEN", "maso": "CAO", "diengiai": "Nguy cơ cao", "thuoctinh": { "diem_tu": 10, "diem_den": 12 }, "xoa": 0 },
+  { "type": "BRADEN", "maso": "RATCAO", "diengiai": "Nguy cơ rất cao", "thuoctinh": { "diem_tu": 0, "diem_den": 9 }, "xoa": 0 },
+
+  // ---- Thang điểm MORSE (nguy cơ té ngã) ----
+  { "type": "MORSE", "maso": "THAP", "diengiai": "Nguy cơ thấp", "thuoctinh": { "diem_tu": 0, "diem_den": 24 }, "xoa": 0 },
+  { "type": "MORSE", "maso": "TRUNGBINH", "diengiai": "Nguy cơ trung bình", "thuoctinh": { "diem_tu": 25, "diem_den": 44 }, "xoa": 0 },
+  { "type": "MORSE", "maso": "CAO", "diengiai": "Nguy cơ cao", "thuoctinh": { "diem_tu": 45, "diem_den": 125 }, "xoa": 0 },
+
+  // ---- Thang điểm đau NIPS (0 -> 7) ----
+  { "type": "NIPS", "maso": "0", "diengiai": "0 điểm", "thuoctinh": { "diem_tu": 0, "diem_den": 0 }, "xoa": 0 },
+  { "type": "NIPS", "maso": "1-2", "diengiai": "1-2 điểm (đau nhẹ)", "thuoctinh": { "diem_tu": 1, "diem_den": 2 }, "xoa": 0 },
+  { "type": "NIPS", "maso": "3-4", "diengiai": "3-4 điểm (đau vừa)", "thuoctinh": { "diem_tu": 3, "diem_den": 4 }, "xoa": 0 },
+  { "type": "NIPS", "maso": "5-7", "diengiai": "5-7 điểm (đau nặng)", "thuoctinh": { "diem_tu": 5, "diem_den": 7 }, "xoa": 0 },
+
+  // ---- Thang điểm đau FLACC (0 -> 10) ----
+  { "type": "FLACC", "maso": "0", "diengiai": "0 điểm (không đau)", "thuoctinh": { "diem_tu": 0, "diem_den": 0 }, "xoa": 0 },
+  { "type": "FLACC", "maso": "1-3", "diengiai": "1-3 điểm (đau nhẹ)", "thuoctinh": { "diem_tu": 1, "diem_den": 3 }, "xoa": 0 },
+  { "type": "FLACC", "maso": "4-6", "diengiai": "4-6 điểm (đau vừa)", "thuoctinh": { "diem_tu": 4, "diem_den": 6 }, "xoa": 0 },
+  { "type": "FLACC", "maso": "7-10", "diengiai": "7-10 điểm (đau nặng)", "thuoctinh": { "diem_tu": 7, "diem_den": 10 }, "xoa": 0 },
+
+  // ---- Thang điểm đau FACES (0 -> 10) ----
+  { "type": "FACES", "maso": "0", "diengiai": "0 điểm (không đau)", "thuoctinh": { "diem_tu": 0, "diem_den": 0 }, "xoa": 0 },
+  { "type": "FACES", "maso": "2-4", "diengiai": "2-4 điểm (đau nhẹ)", "thuoctinh": { "diem_tu": 2, "diem_den": 4 }, "xoa": 0 },
+  { "type": "FACES", "maso": "6-8", "diengiai": "6-8 điểm (đau vừa)", "thuoctinh": { "diem_tu": 6, "diem_den": 8 }, "xoa": 0 },
+  { "type": "FACES", "maso": "10", "diengiai": "10 điểm (đau nặng nhất)", "thuoctinh": { "diem_tu": 10, "diem_den": 10 }, "xoa": 0 }
+]

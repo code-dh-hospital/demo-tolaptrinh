@@ -1,0 +1,27 @@
+[
+  // Đợt điều trị demo, khóa liên kết mabn + makb + maba
+  {
+    "mabn": "63408",
+    "makb": "KB_DEMO_001",
+    "maba": "010307/26",
+    "iddienbien": 88123,
+    "makhoa": "NTH",
+    "tenkhoa": "KHOA NỘI TỔNG HỢP",
+    "phong": "Buồng 413",
+    "giuong": "H029",
+    "ngayvaovien": "2026-03-28",
+    "chandoan": "[J06.9] Nhiễm trùng đường hô hấp trên cấp, không phân loại"
+  },
+  {
+    "mabn": "163907",
+    "makb": "KB_DEMO_002",
+    "maba": "022580/26",
+    "iddienbien": 88124,
+    "makhoa": "HSTC",
+    "tenkhoa": "KHOA HSTC VÀ CHỐNG ĐỘC",
+    "phong": "Buồng 1",
+    "giuong": "H014",
+    "ngayvaovien": "2026-07-12",
+    "chandoan": "[M30.3] Hội chứng hạch bạch huyết niêm mạc [Kawasaki]"
+  }
+]

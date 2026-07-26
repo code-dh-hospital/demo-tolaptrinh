@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Test console (.NET 8) kiểm thử LUỒNG DỮ LIỆU của demo mà KHÔNG cần DevExpress.
+    Chiến lược: include trực tiếp các file source THUẦN (không tham chiếu DevExpress)
+    bằng <Compile Include>, để test chạy trên CHÍNH code thật thay vì bản copy.
+
+    Các file KHÔNG include vì phụ thuộc DevExpress:
+      - Reports/Reports/rptDynamicCare.cs
+      - WinForms/Services/DynamicGridBuilder.cs, GridPayloadMapper.cs
+      - WinForms/Editors/*, WinForms/Forms/*
+  -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CsCareJsonDemo.Tests</AssemblyName>
+    <RootNamespace>CsCareJsonDemo.Tests</RootNamespace>
+    <!-- Tắt auto-include để tự kiểm soát danh sách file compile. -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <!-- File test của chính project này -->
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="TestHarness.cs" />
+    <Compile Include="Tests\JsoncTests.cs" />
+    <Compile Include="Tests\CatalogTests.cs" />
+    <Compile Include="Tests\RoundTripTests.cs" />
+    <Compile Include="Tests\ValueTokenMapperTests.cs" />
+    <Compile Include="Tests\MaHoaParserTests.cs" />
+    <Compile Include="Tests\ValidatorTests.cs" />
+    <Compile Include="Tests\PagingTests.cs" />
+    <Compile Include="Tests\RendererTests.cs" />
+    <Compile Include="Tests\SamplePhieuTests.cs" />
+  </ItemGroup>
+
+  <!-- ===== Source THUẦN được đưa vào biên dịch (chính code thật) ===== -->
+  <ItemGroup>
+    <!-- Domain -->
+    <Compile Include="..\CsCareJsonDemo.Domain\Json\JsoncDocument.cs" />
+    <Compile Include="..\CsCareJsonDemo.Domain\Models\ConfigModels.cs" />
+    <Compile Include="..\CsCareJsonDemo.Domain\Models\PhieuChamSocModel.cs" />
+    <Compile Include="..\CsCareJsonDemo.Domain\Models\TableModels.cs" />
+    <Compile Include="..\CsCareJsonDemo.Domain\Services\ValueTokenMapper.cs" />
+    <Compile Include="..\CsCareJsonDemo.Domain\Services\MaHoaParser.cs" />
+    <Compile Include="..\CsCareJsonDemo.Domain\Services\PhieuValidator.cs" />
+    <!-- Reports.Services (thuần, không DevExpress) -->
+    <Compile Include="..\CsCareJsonDemo.Reports\Services\ReportPagingService.cs" />
+    <Compile Include="..\CsCareJsonDemo.Reports\Services\ReportValueRenderer.cs" />
+    <!-- WinForms.Services (thuần, không DevExpress) -->
+    <Compile Include="..\CsCareJsonDemo.WinForms\Services\JsoncFileService.cs" />
+    <Compile Include="..\CsCareJsonDemo.WinForms\Services\PhieuFileService.cs" />
+    <Compile Include="..\CsCareJsonDemo.WinForms\Services\DemoDataContext.cs" />
+  </ItemGroup>
+
+</Project>

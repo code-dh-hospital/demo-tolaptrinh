@@ -1,0 +1,88 @@
+{
+  // Header tương đương cs_phieuchamsoc
+  "idchamsoc": 1001,
+  "maloai": "CS_C23",
+  "mabn": "63408",
+  "makb": "KB_DEMO_001",
+  "maba": "010307/26",
+  "iddienbien": 88123,
+  "ngaychamsoc": "2026-03-31",
+  "hanhchinh": {
+    "tenbn": "Trịnh Ngọc Linh Đan",
+    "ngaysinh": "2023-05-27",
+    "gioitinh": "Nữ",
+    "tenkhoa": "KHOA NỘI TỔNG HỢP",
+    "phong": "Buồng 413",
+    "giuong": "H029",
+    "ms": "38/BV2",
+    "chandoan": "[J06.9] Nhiễm trùng đường hô hấp trên cấp, không phân loại"
+  },
+  "thongtinchung": {
+    "co_diung": false,
+    "tiensudiung": "Chưa ghi nhận",
+    "ghichu_dd": "Hướng dẫn tập thở + ho có kiểm soát, Vỗ rung dẫn lưu tư thế",
+    "bangiao": null
+  },
+  "chandoandd": [
+    { "stt": 1, "ma": "HH", "chandoan": "Ho không hiệu quả liên quan đến yếu cơ hô hấp", "muctieu": "NB ho tống đàm hiệu quả sau can thiệp" }
+  ],
+  "xoa": 0,
+  "trangthai": 0,
+  "cot": [
+    {
+      "thutu": 1,
+      "ngay": "2026-03-31",
+      "gio": "07:00",
+      "manv": "DD0123",
+      "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như",
+      "ma_phancap": "3",
+      "giatri": {
+        "ND_TONGQUAT": "bé tỉnh môi hồng chi ấm thở đều mạch quay rõ bụng mềm ho, sổ mũi",
+        "VS_MACH": 134,
+        "VS_NHIETDO": 37.5,
+        "VS_NHIPTHO": 32,
+        "VS_SPO2": 98,
+        "TT_DANIEM": "HONG",
+        "TT_TRIGIAC": "TINHTAO",
+        "HH_OXY": "CANULA",
+        "HH_LITPHUT": 1,
+        "TH_MACHTC": "DEU",
+        "DD_CHEDOAN": ["CHAO", "SUA"],
+        "TD_BRADEN": "KHONG",
+        "TD_MORSE": "THAP",
+        "CT_DIEUDUONG": "lau mát tích cực"
+      },
+      "mahoa": { "T": ["1"], "C": ["C2", "C3"], "TV": ["4", "10"] }
+    },
+    {
+      "thutu": 2,
+      "ngay": "2026-03-31",
+      "gio": "10:00",
+      "manv": "DD0123",
+      "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như",
+      "ma_phancap": "3",
+      "giatri": { "VS_MACH": 130, "VS_NHIETDO": 37, "VS_NHIPTHO": 30, "VS_SPO2": 98, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "CANULA", "HH_LITPHUT": 1, "TH_MACHTC": "DEU", "DD_CHEDOAN": ["CHAO", "SUA"], "TD_BRADEN": "KHONG", "TD_MORSE": "THAP" },
+      "mahoa": { "T": ["1"], "C": ["C2", "C3"], "TV": ["4", "10"] }
+    },
+    {
+      "thutu": 3,
+      "ngay": "2026-03-31",
+      "gio": "13:00",
+      "manv": "DD0123",
+      "tennv_snapshot": "CN ĐD Nguyễn Dương Hồng Như",
+      "ma_phancap": "3",
+      "giatri": { "VS_MACH": 128, "VS_NHIETDO": 37, "VS_NHIPTHO": 30, "VS_SPO2": 98, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "CANULA", "HH_LITPHUT": 1, "TH_MACHTC": "DEU", "DD_CHEDOAN": ["CHAO", "SUA"], "TD_BRADEN": "KHONG", "TD_MORSE": "THAP" },
+      "mahoa": { "T": ["1"], "C": ["C2", "C3"], "TV": ["4", "10"] }
+    },
+    {
+      "thutu": 4,
+      "ngay": "2026-03-31",
+      "gio": "19:00",
+      "manv": "DD0124",
+      "tennv_snapshot": "ĐD Nguyễn Huỳnh Hương",
+      "ma_phancap": "3",
+      "giatri": { "VS_MACH": 130, "VS_NHIETDO": 37, "VS_NHIPTHO": 30, "VS_SPO2": 98, "TT_DANIEM": "HONG", "TT_TRIGIAC": "TINHTAO", "HH_OXY": "CANULA", "HH_LITPHUT": 1, "TH_MACHTC": "DEU", "DD_CHEDOAN": ["CHAO", "SUA"], "TD_BRADEN": "KHONG", "TD_MORSE": "THAP" },
+      "mahoa": { "T": ["1"], "C": ["C2", "C3"], "TV": ["4", "10"] }
+    }
+  ]
+}
